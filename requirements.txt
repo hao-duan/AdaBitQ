@@ -1,0 +1,11 @@
+faiss_cpu==1.12.0
+h5py==3.15.1
+matplotlib==3.11.0
+numpy==2.5.1
+pandas==3.0.3
+pulp==3.3.0
+ruptures==1.1.10
+scikit_learn==1.9.0
+scipy==1.18.0
+tools==1.0.30
+tqdm==4.67.1
