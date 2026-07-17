@@ -4,7 +4,7 @@
 
 ## Project Structure
 
-> **Note:** AdaBitQ is implemented on top of the **RaBitQ Library**. For the code architecture related to index construction and query processing, please refer to the RaBitQ Library: https://github.com/VectorDB-NTU/RaBitQ-Library. Only the core code files of AdaBitQ are described below.
+**Note:** Only the core code files of AdaBitQ are described below.
 
 
 | Folder/File                                                                             | Description                                                                                                                                                                                                                              |
