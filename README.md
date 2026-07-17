@@ -119,7 +119,7 @@ python bit_allocation_main_experiment.py
 python bit_allocation.py
 ```
 
-**Note:** This process generates multiple candidate allocation schemes, evaluates their performance according to predefined rules, and returns one of them. If you want to generate all candidate schemes first and evaluate them collectively, you can comment out the performance evaluation section in the corresponding code file and run `evaluate.py` for batch evaluation. In `bit_allocation_main_experiment.py`, the relevant codes are located at lines 1055-1113.
+**Note:** This process generates multiple candidate allocation schemes, evaluates their performance according to predefined rules, and returns one of them. If you want to generate all candidate schemes first and evaluate them collectively, you can comment out the performance evaluation section in the corresponding code file and run `evaluate.py` for batch evaluation. In `bit_allocation_main_experiment.py`, the relevant codes are located at lines 1055-1108.
 
 ```bash
 python evaluate.py
