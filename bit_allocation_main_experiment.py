@@ -1058,16 +1058,12 @@ if __name__ == "__main__":
             best_total_bits = None
 
             for alpha_B in tqdm(alpha_B_lis, total=len(alpha_B_lis)):
-                print(f'---------------- 当前 alpha_B: {alpha_B} ----------------')
                 current_best_QPS = -1
                 current_best_group_k = None
                 current_best_bit_total = None
 
-                # 在当前 alpha_B 下遍历所有 group_k
                 for group_k in tqdm(group_k_lis, total=len(group_k_lis)):
-                    # 如果该组合在前面的 MILP 求解阶段被跳过，则这里也跳过
                     if (target_recall, best_b, alpha_B, group_k) not in bits_total_dict:
-                        print(f"跳过 best_b={best_b}, alpha_B={alpha_B}, group_k={group_k}，因为前面没有成功生成 bit allocation")
                         continue
 
                     new_centroids_path = os.path.join(root_dataset_dir, '{}_centroids_{}_{}_{}_{}_{}_{}.fvecs'.format
